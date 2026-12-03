@@ -3,12 +3,12 @@ class Fadly:
     name = "Fadly Muhammad Zakariya"
 
     about = """
-    Hi, I'm Fadly. MTCNA certified network engineer who builds
+    Hi, I'm Fadly. MTCNA certified informatics student who builds
     practical web systems with Laravel and is exploring cybersecurity.
     """
 
     now = {
-        "role": "Network Engineer @ PT Lintas Data Prima",
+        "role": "Student",
         "education": "Informatics Engineering @ Universitas Negeri Malang",
     }
 
